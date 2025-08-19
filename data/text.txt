@@ -1,0 +1,32 @@
+**PORTAS**
+Sensor da Esquerda -> S2
+Sensor do Centro   -> S3
+Sensor da Direita  -> S4
+
+
+
+**CORES**
+
+------------CENTRO-------------------------
+Branco ->  <50
+Preto ->   >3000
+
+------------DIREITA-------------------------
+Branco ->  <30
+Preto ->   >1200
+
+------------ESQUERDA------------------------
+Branco ->  0
+Preto ->   >200
+
+
+**Na Programação - Cores**
+
+Preto = 0
+Branco = 1
+
+
+**Movimentação do PID**
+Se a correção for positiva: Esquerda
+Se a correção for negativa: Direita
+

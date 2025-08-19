@@ -1,0 +1,31 @@
+
+// Seguidor de Linha Completo
+void SeguidorDeLinha_DEUSEBAODEMAIZE(){
+  
+  
+  calcularLeituras();
+
+  velo = 75;
+
+  // Avança para frente
+  if (corEsq == 1 && corCen == 0 && corDir == 1 && lock1 == 1){
+    Serial.println("EXEC: 1");
+    PID_DEUSEFIEL_OBGJESUS_THANKSGOD_ALELOHIA();
+    
+  }
+
+  if (corEsq == 1 && corCen == 1 && corDir == 1 && lock2 == 1){
+    Serial.println("EXEC: 2");
+    PID_ON = 0;
+    moverReto(velo, 0);
+  }  
+ 
+  if (corEsq == 0 && corCen == 0 && corDir == 0 && lock3 == 1){
+    PID_ON = 0;
+    Serial.println("EXEC: 3");
+    moverReto(velo, 0);
+
+  }
+   
+
+}
