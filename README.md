@@ -32,7 +32,7 @@ O desenvolvimento do Pé de Pano foi um marco para todos nós. Desde a estrutura
 Este repositório é um reflexo do que absorvi ao longo dessa jornada. Entre os principais aprendizados, destaco:
 
 - **Controle PID**: O conceito de Proporcional, Integral e Derivativo foi fundamental para que o Pé de Pano conseguisse seguir a linha com precisão e estabilidade, mesmo diante de curvas acentuadas ou trechos complexos da pista.
-- **Programação de Micropcontroladores**: Ganhei experiência na programação de placas como Arduino, entendendo como trabalhar com entradas analógicas e digitais, PWM, leitura de sensores e controle de atuadores.
+- **Programação de Microcontroladores**: Ganhei experiência na programação de placas como Arduino, entendendo como trabalhar com entradas analógicas e digitais, PWM, leitura de sensores e controle de atuadores.
 - **Sensores de Linha**: Aprendi a calibrar sensores infravermelhos e a interpretar seus sinais para tomada de decisão em tempo real.
 - **Estratégias de Navegação**: Desenvolvi algoritmos capazes de identificar bifurcações, curvas e tomadas de decisão rápida para que o robô nunca perdesse o caminho.
 - **Debugging e Testes**: A prática constante de testes e aprimoramentos me ensinou sobre depuração eficiente, análise de logs e ajustes finos em campo.
